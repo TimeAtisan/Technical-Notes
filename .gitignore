@@ -1,0 +1,30 @@
+# 操作系统生成的文件
+.DS_Store       # macOS
+Thumbs.db       # Windows
+
+# 临时文件
+*.log           # 日志文件
+*.tmp           # 临时文件
+*.swp           # vim swap 文件
+*.swo           # vim swap 文件
+*.bak           # 备份文件
+
+# 编辑器相关
+.vscode/        # VS Code 配置文件夹
+.idea/          # IntelliJ/IDEA 配置文件夹
+*.sublime-*     # Sublime Text 配置文件
+
+# Python 项目常用
+__pycache__/    # Python 缓存
+*.pyc           # Python 编译文件
+
+# Node.js 项目常用
+node_modules/   # Node.js 依赖
+
+# 压缩包或二进制
+*.zip
+*.tar.gz
+*.exe
+*.dll
+*.so
+
